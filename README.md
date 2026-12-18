@@ -8,7 +8,7 @@ Explorateur de fichiers façon Finder, réutilisable dans toute application Nuxt
 
 ```json
 // package.json
-"dependencies": { "@rocket/file-explorer": "github:fayouz/rocket-file-explorer#semver:^0.1.0" }
+"dependencies": { "@rocket/file-explorer": "github:loussatech/rocket-file-explorer#semver:^0.1.0" }
 ```
 
 ```ts
